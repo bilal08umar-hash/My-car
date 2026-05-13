@@ -1,0 +1,32 @@
+body {
+  background-image: url('https://zefirka.club/uploads/posts/2023-01/1674148171_1-zefirka-club-p-oboi-na-telefon-chernie-s-sinim-vertikalni-1.jpg'); /* Фоновое изображение */
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center; 
+  color: #00c2f8; 
+  font-family: Arial, sans-serif;
+}
+h1, h2 {
+  text-align: center;
+}
+.photo {
+  display: block;
+  margin: 0 auto;
+  border: 5px solid #005a8b; 
+  width: 300px; 
+  height: auto;
+}
+table {
+  width: 80%;
+  margin: 20px auto;
+  border-collapse: collapse;
+}
+th, td {
+  border: 1px solid #00538b9e;
+  padding: 10px;
+  text-align: center;
+}
+th {
+  background-color: rgba(4, 108, 152, 0.7);
+  color: white;
+}
